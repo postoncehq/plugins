@@ -1,6 +1,6 @@
 # PostOnce plugins for Claude Code
 
-The Claude Code plugin marketplace for [PostOnce](https://postonce.to)'s social media MCP servers. Each plugin connects your agent to one platform through its official API and adds the writing skills for that platform.
+The Claude Code plugin marketplace for [PostOnce](https://postonce.to?utm_source=github&utm_campaign=plugins)'s social media MCP servers. Each plugin connects your agent to one platform through its official API and adds the writing skills for that platform.
 
 ```bash
 claude plugin marketplace add postoncehq/plugins
@@ -22,7 +22,7 @@ The first time you use a PostOnce tool, Claude Code asks you to sign in to PostO
 | [`bluesky-mcp`](https://github.com/postoncehq/bluesky-mcp) | Bluesky posts, bios and custom domain handles |
 | [`pinterest-mcp`](https://github.com/postoncehq/pinterest-mcp) | Pinterest pins, descriptions, keywords, boards and blog-to-pins |
 
-Every plugin also includes a content calendar skill and the shared `postonce` publishing skill. Claude (claude.ai and desktop) and ChatGPT users don't need a plugin: add `https://postonce.to/mcp` as a custom connector instead. See [PostOnce integrations](https://postonce.to/integrations).
+Every plugin also includes a content calendar skill and the shared `postonce` publishing skill. Claude (claude.ai and desktop) and ChatGPT users don't need a plugin: add `https://postonce.to/mcp` as a custom connector instead. See [PostOnce integrations](https://postonce.to/integrations?utm_source=github&utm_campaign=plugins).
 
 ## License
 
