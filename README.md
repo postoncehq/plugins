@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/cover.png" alt="PostOnce plugins for Claude Code" width="100%"></p>
+
 # PostOnce plugins for Claude Code
 
 The Claude Code plugin marketplace for [PostOnce](https://postonce.to?utm_source=github&utm_campaign=plugins)'s social media MCP servers. Each plugin connects your agent to one platform through its official API and adds the writing skills for that platform.
