@@ -8,7 +8,6 @@
   "plugins": [
     {
       "name": "postonce",
-      "version": "0.3.0",
       "description": "Social media skills and publishing for 9 platforms.",
       "category": "productivity",
       "homepage": "https://github.com/postoncehq/postonce-skills",
